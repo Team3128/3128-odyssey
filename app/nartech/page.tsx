@@ -351,7 +351,7 @@ export default function TechnicalBinder() {
     let robotRoot: THREE.Object3D | null = null
 
     gltfLoader.load(
-      'models/3128robot2026.glb',
+      'models/3128robot2027-optimized.glb',
       (gltf) => {
         if (disposed) return
         robotRoot = gltf.scene
